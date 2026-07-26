@@ -1,0 +1,17 @@
+[package]
+name = "hermit"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Hermetic ELF package manager CLI"
+default-run = "hermit"
+
+[[bin]]
+name = "hermit"
+path = "src/main.rs"
+
+[dependencies]
+hermit-core = { workspace = true }
+anyhow = { workspace = true }
+clap = { workspace = true }
+semver = { workspace = true }

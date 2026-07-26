@@ -1,0 +1,32 @@
+{
+  "packages": [
+    {
+      "name": "libb",
+      "version": "1.0.0",
+      "provides": ["libb.so"],
+      "dependencies": {},
+      "description": "libb",
+      "source_dir": "libb-1.0.0"
+    },
+    {
+      "name": "liba",
+      "version": "1.0.0",
+      "provides": ["liba.so"],
+      "dependencies": {
+        "libb": "^1.0"
+      },
+      "description": "liba",
+      "source_dir": "liba-1.0.0"
+    },
+    {
+      "name": "app",
+      "version": "1.0.0",
+      "provides": [],
+      "dependencies": {
+        "liba": ">=1.0.0"
+      },
+      "description": "demo app",
+      "source_dir": "app-1.0.0"
+    }
+  ]
+}
